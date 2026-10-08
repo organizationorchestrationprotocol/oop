@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "runtime": {
+    "runtime_name": "configure-runtime-name",
+    "installation_uid": "configure-installation-uid",
+    "interface": "oop-context-1",
+    "lifecycle": "bootstrapping",
+    "filesystem_local": false,
+    "instruction_sources": {
+      "organization": null
+    }
+  },
+  "enforcement": {
+    "disabled": false
+  },
+  "instructions": []
+}
