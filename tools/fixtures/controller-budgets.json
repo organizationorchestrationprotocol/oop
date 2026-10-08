@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "purpose": "Producer UTF-8 byte ceilings for actual executions of the self-contained controller. Bytes are not tokens or money; new size requires explained reviewed budgets.",
+  "scenarios": {
+    "native_instruction": {
+      "max_bytes": 700
+    },
+    "native_response_file": {
+      "max_bytes": 42000
+    },
+    "record_accepted": {
+      "max_bytes": 51000
+    },
+    "record_rejected": {
+      "max_bytes": 51500
+    },
+    "snapshot": {
+      "max_bytes": 51000
+    }
+  },
+  "basis": "Disposable controller fixture with complete source-bound procedures, context layers and state-aware routing. Measured ordinary host execution: native instruction 505 bytes, persisted response 12883 bytes, accepted record 48667 bytes, rejected record 48979 bytes and snapshot 48382 bytes. Direct responses carry the complete specialist procedure and verification guidance; native delivery factors the procedure into an immutable component. Ceilings allow bounded host path variation. Bytes are neither tokens nor monetary costs."
+}
